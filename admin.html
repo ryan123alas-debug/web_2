@@ -1,0 +1,117 @@
+<section id="admin" class="page-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Admin Panel</h2>
+            <p>Manage your website content and orders</p>
+        </div>
+        
+        <div class="admin-panel">
+            <div class="admin-nav">
+                <button class="admin-nav-btn active" data-target="content-management">Content Management</button>
+                <button class="admin-nav-btn" data-target="order-management">Order Management</button>
+                <button class="admin-nav-btn" data-target="user-management">User Management</button>
+                <button class="admin-nav-btn" data-target="menu-management">Menu Management</button>
+                <button class="admin-nav-btn" data-target="settings">Settings</button>
+                <button class="admin-nav-btn" id="admin-logout-btn" style="margin-left: auto; color: var(--primary);"><i class="fas fa-sign-out-alt"></i> Logout</button>
+            </div>
+            
+            <div id="content-management" class="admin-section active">
+                <h3>Content Management</h3>
+                <p>Edit your website content here.</p>
+                
+                <div class="admin-form">
+                    <div class="form-group">
+                        <label for="admin-restaurant-name">Restaurant Name</label>
+                        <input type="text" id="admin-restaurant-name" value="Takoyaki Corner">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="admin-description">Description</label>
+                        <textarea id="admin-description">Bringing authentic Japanese street food flavors to the heart of Surigao del Sur</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-phone">Phone Number</label>
+                        <input type="text" id="admin-phone" value="083-345-6789">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-address">Address</label>
+                        <textarea id="admin-address">Cantilan, Surigao del Sur</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-hours">Operating Hours</label>
+                        <input type="text" id="admin-hours" value="Daily: 10:00 AM – 8:00 PM">
+                    </div>
+                    
+                    <button class="btn" id="save-content"><i class="fas fa-save"></i>Save Changes</button>
+                </div>
+            </div>
+            
+            <div id="order-management" class="admin-section">
+                <h3>Order Management</h3>
+                <p>View and manage customer orders.</p>
+                <div id="orders-list">
+                    <!-- Orders will be dynamically added here -->
+                </div>
+            </div>
+            
+            <div id="user-management" class="admin-section">
+                <h3>User Management</h3>
+                <p>View and manage user accounts.</p>
+                <div id="users-list">
+                    <!-- Users will be dynamically listed here -->
+                </div>
+            </div>
+
+            <div id="menu-management" class="admin-section">
+                <h3>Menu Management</h3>
+                <p>Add, edit, or remove menu items.</p>
+                
+                <div style="margin-bottom: 2rem;">
+                    <button class="btn" id="add-menu-item"><i class="fas fa-plus"></i> Add New Menu Item</button>
+                </div>
+                
+                <div id="menu-items-list">
+                    <!-- Menu items will be dynamically listed here -->
+                </div>
+            </div>
+            
+            <div id="settings" class="admin-section">
+                <h3>Settings</h3>
+                <p>Configure your website settings.</p>
+                
+                <div class="admin-form">
+                    <div class="form-group">
+                        <label for="admin-email">Admin Email</label>
+                        <input type="email" id="admin-email" value="admin@takoyakicorner.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="admin-password">New Password</label>
+                        <input type="password" id="admin-password" placeholder="Enter new password">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-notifications">Email Notifications</label>
+                        <div>
+                            <label><input type="checkbox" id="notify-orders" checked> New orders</label>
+                            <label style="margin-left: 15px;"><input type="checkbox" id="notify-users" checked> New user registrations</label>
+                        </div>
+                    </div>
+                    
+                    <button class="btn"><i class="fas fa-save"></i>Save Settings</button>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1.5rem; background: var(--gray-light); border-radius: var(--radius);">
+                    <h4>System Information</h4>
+                    <p>Total Users: <span id="total-users">0</span></p>
+                    <p>Total Orders: <span id="total-orders-admin">0</span></p>
+                    <p>Total Revenue: <span id="total-revenue">P0.00</span></p>
+                    <p>Last Login: <span id="last-login">Never</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,25 @@
+<section id="cart" class="page-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Your Cart</h2>
+            <p>Review your order before checkout</p>
+        </div>
+        
+        <div id="cart-content">
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be dynamically added here -->
+                <p id="empty-cart-message" style="text-align: center; padding: 2rem; color: var(--text-light);">Your cart is empty. Add some delicious takoyaki!</p>
+            </div>
+            
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">P0.00</span>
+            </div>
+            
+            <div class="cart-actions">
+                <button class="btn" id="continue-shopping"><i class="fas fa-arrow-left"></i> Continue Shopping</button>
+                <button class="btn" id="checkout-btn" disabled><i class="fas fa-credit-card"></i> Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+</section>

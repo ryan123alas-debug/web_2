@@ -1,0 +1,107 @@
+<section id="profile" class="page-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>My Profile</h2>
+            <p>Manage your account information and preferences</p>
+        </div>
+        
+        <!-- Success message for profile updates -->
+        <div class="profile-save-message" id="profile-save-message">
+            <i class="fas fa-check-circle"></i> Profile updated successfully!
+        </div>
+        
+        <div class="profile-header">
+            <div class="profile-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="profile-info">
+                <h2 id="profile-fullname">User Name</h2>
+                <p><i class="fas fa-user"></i> Username: <span id="profile-username">username</span></p>
+                <p><i class="fas fa-envelope"></i> Email: <span id="profile-email">user@example.com</span></p>
+                <p><i class="fas fa-phone"></i> Phone: <span id="profile-phone">+1234567890</span></p>
+                <p><i class="fas fa-calendar"></i> Member since: <span id="joined-date">January 2024</span></p>
+            </div>
+        </div>
+        
+        <div class="profile-form">
+            <h3>Edit Profile Information</h3>
+            <form id="profile-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="profile-first-name">First Name</label>
+                        <input type="text" id="profile-first-name" placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-last-name">Last Name</label>
+                        <input type="text" id="profile-last-name" placeholder="Enter your last name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-username-input">Username</label>
+                    <input type="text" id="profile-username-input" placeholder="Enter your username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-email-input">Email Address</label>
+                    <input type="email" id="profile-email-input" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-phone-input">Phone Number</label>
+                    <input type="tel" id="profile-phone-input" placeholder="Enter your phone number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-address">Delivery Address</label>
+                    <textarea id="profile-address" placeholder="Enter your delivery address"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-preferences">Preferences</label>
+                    <div>
+                        <label><input type="checkbox" id="preference-spicy"> Prefer spicy food</label>
+                        <label><input type="checkbox" id="preference-vegetarian" style="margin-left: 15px;"> Vegetarian options</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="profile-password">Change Password (leave blank to keep current)</label>
+                    <input type="password" id="profile-password" placeholder="Enter new password">
+                </div>
+                
+                <button type="submit" class="btn"><i class="fas fa-save"></i> Save Changes</button>
+            </form>
+        </div>
+        
+        <div style="margin-top: 3rem; padding: 2rem; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);">
+            <h3>Order History</h3>
+            <p id="no-orders-message" style="font-style: italic; color: var(--text-light);">You haven't placed any orders yet.</p>
+            <div id="order-history">
+                <!-- Order history will be dynamically added here -->
+            </div>
+        </div>
+
+        <div style="margin-top: 2rem; padding: 2rem; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);">
+            <h3>Account Statistics</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="total-orders">0</div>
+                    <div>Total Orders</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="total-spent">P0.00</div>
+                    <div>Total Spent</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="favorite-item">None</div>
+                    <div>Favorite Item</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="member-days">0</div>
+                    <div>Days as Member</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

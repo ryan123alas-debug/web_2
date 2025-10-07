@@ -1,0 +1,90 @@
+<!-- Admin Login Modal -->
+<div id="admin-login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Admin Login</h2>
+        <form id="admin-login-form">
+            <div class="form-group">
+                <label for="admin-username">Username</label>
+                <input type="text" id="admin-username" placeholder="Enter username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" placeholder="Enter password" required>
+            </div>
+            
+            <button type="submit" class="btn"><i class="fas fa-sign-in-alt"></i>Login</button>
+        </form>
+    </div>
+</div>
+
+<!-- User Login/Register Modal -->
+<div id="user-login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>User Account</h2>
+        
+        <div class="modal-tabs">
+            <div class="modal-tab active" data-target="login-section">Login</div>
+            <div class="modal-tab" data-target="register-section">Register</div>
+        </div>
+        
+        <div id="login-section" class="modal-section active">
+            <form id="user-login-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <input type="text" id="login-email" placeholder="Enter email or username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter password" required>
+                </div>
+                
+                <button type="submit" class="btn"><i class="fas fa-sign-in-alt"></i>Login</button>
+            </form>
+        </div>
+        
+        <div id="register-section" class="modal-section">
+            <form id="user-register-form">
+                <div class="form-group">
+                    <label for="register-first-name">First Name</label>
+                    <input type="text" id="register-first-name" placeholder="Enter your first name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-last-name">Last Name</label>
+                    <input type="text" id="register-last-name" placeholder="Enter your last name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-username">Username</label>
+                    <input type="text" id="register-username" placeholder="Choose a username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-phone">Phone Number</label>
+                    <input type="tel" id="register-phone" placeholder="Enter your phone number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-confirm-password">Confirm Password</label>
+                    <input type="password" id="register-confirm-password" placeholder="Confirm your password" required>
+                </div>
+                
+                <button type="submit" class="btn"><i class="fas fa-user-plus"></i>Register</button>
+            </form>
+        </div>
+    </div>
+</div>
